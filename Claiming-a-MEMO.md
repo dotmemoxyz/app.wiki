@@ -19,6 +19,14 @@ If you have received a MEMO code from an event organizer:
 2. Click on the QR code icon if you prefer to scan a QR code
 3. Click "Continue"
 
+## Try It Now!
+We've created a test MEMO for you to try out the claiming process. Follow these steps:
+
+1. Go to our [test MEMO claim page](https://dotmemo.xyz/claim/dotdark)
+2. Enter the code: dotdark
+3. Follow the prompts to claim your first MEMO
+4. This test MEMO will help you understand how the claiming process works and give you a taste of what Dotmemo offers!
+
 ## After Claiming
 
 Once you've successfully claimed a MEMO:
