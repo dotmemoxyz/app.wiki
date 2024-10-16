@@ -28,16 +28,13 @@ The NFTs pallet is a module in the Substrate framework that provides functionali
 ## Using Dotmemo
 
 ### How do I claim a MEMO?
-To claim a MEMO, visit the Dotmemo website, click on "Claim," and enter either the MEMO code provided by the event organizer or your DOT address.
+To claim a MEMO, visit the Dotmemo website, click on "Claim," and enter either the MEMO code provided by the event organizer or scan a QR code
 
 ### Can I create my own MEMO?
 Yes, event organizers can create their own MEMOs. Click on "Create" on the Dotmemo website and follow the prompts to set up your MEMO.
 
 ### What do I need to use Dotmemo?
-You'll need a Polkadot-compatible wallet to interact with Dotmemo. Popular options include PolkadotJS Extension and Talisman.
-
-### Are MEMOs transferable?
-The transferability of MEMOs depends on how they were set up by the creator. Some may be transferable, while others may be bound to the original recipient.
+You'll need a Polkadot-compatible wallet to interact with Dotmemo. Popular options include Nova Wallet, Talisman & Subwallet.
 
 ## Troubleshooting
 
