@@ -1,5 +1,3 @@
----
-
 ## Connect with Dotmemo
 
 | Resource | Link |
