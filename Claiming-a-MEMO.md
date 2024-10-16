@@ -43,4 +43,4 @@ If you encounter any issues while claiming a MEMO:
 - Check that the MEMO is still available for claiming (some may have limited quantities)
 - Make sure your wallet is properly connected to the Dotmemo dApp
 
-For further assistance, please [contact our support team](mailto:support@dotmemo.xyz).
+For further assistance, please [contact our support team](https://t.me/dotmemoxyz).
