@@ -42,7 +42,7 @@ You'll need a Polkadot-compatible wallet to interact with Dotmemo. Popular optio
 Ensure you're using the correct MEMO code or DOT address. Also, check that the MEMO is still available for claiming and that your wallet is properly connected.
 
 ### Where can I view my claimed MEMOs?
-You can view your MEMOs in your Polkadot wallet or on https://kodadot.xyz if you connect & view your profile.
+You can view your MEMOs in your Polkadot wallet.
 
 ### I'm having technical issues. Where can I get help?
 For technical support, please contact our support team at https://t.me/dotmemoxyz.
