@@ -46,4 +46,4 @@ Check out some of our featured MEMOs to see how others are using Dotmemo:
 
 ## Need Help?
 
-If you have any questions or need assistance, please check our [FAQ](./FAQ) or [contact our support team](mailto:support@dotmemo.xyz).
+If you have any questions or need assistance, please check our [FAQ](./FAQ) or [contact our support team](https://t.me/dotmemoxyz).
