@@ -16,7 +16,7 @@ Hackers with claimed Road to Sub Zero MEMOs will be eligible for special communi
 
 ### Step 1: Create Your Event MEMO
 
-1. Visit [[dotmemo.xyz](https://dotmemo.xyz/)](https://dotmemo.xyz)
+1. Visit https://dotmemo.xyz
 2. Click **"Create"**
 3. Fill out the form with your event details:
    - **Artwork**: Upload this gif: https://drive.google.com/drive/folders/1jRKASgm_ly1TsSAcK8kzD8HH8xeTF5pc
@@ -44,14 +44,12 @@ For additional resources, templates, and detailed guides:
 
 ## 🔗 Quick Links
 
-- [[How to Create a MEMO](https://claude.ai/chat/Creating-a-MEMO)](./Creating-a-MEMO) - Detailed creation guide
-- [[How to Claim a MEMO](https://claude.ai/chat/Claiming-a-MEMO)](./Claiming-a-MEMO) - Guide for attendees
-- [[Dotmemo dApp](https://dotmemo.xyz/)](https://dotmemo.xyz) - Create and claim MEMOs
+- Dotmemo Wiki - https://github.com/dotmemoxyz/app/wiki
 
 ## 💬 Need Help?
 
-- Join our [[Telegram Support](https://t.me/dotmemoxyz)](https://t.me/dotmemoxyz)
-- Follow [[@polkadotmemo](https://x.com/polkadotmemo)](https://x.com/polkadotmemo) for updates
+- Join our Telegram Support https://t.me/dotmemoxyz
+- Follow https://x.com/polkadotmemo for updates
 
 ---
 
