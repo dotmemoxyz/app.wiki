@@ -54,4 +54,4 @@ For additional resources, templates, and detailed guides:
 ---
 
 
-© 2024 Dotmemo
+© 2025 Dotmemo
