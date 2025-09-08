@@ -6,7 +6,7 @@ Welcome to the Road to Sub Zero meetup series! Event organizers should MEMOs for
 
 To be eligible for the Road to Sub Zero community prize pool:
 
-1. **Attend a Road to Sub Zero meetup**
+1. **Attend a Road to Sub0 meetup**
 2. **Claim the MEMO** provided by the event organizer
 3. **Submit your project** with your claimed MEMO as proof of participation
 
@@ -20,7 +20,7 @@ Hackers with claimed Road to Sub Zero MEMOs will be eligible for special communi
 2. Click **"Create"**
 3. Fill out the form with your event details:
    - **Artwork**: Upload this gif: https://drive.google.com/drive/folders/1jRKASgm_ly1TsSAcK8kzD8HH8xeTF5pc
-   - **MEMO name**: "Road to Sub Zero - [Your City/Event Name]"
+   - **MEMO name**: "Road to Sub0 - [Your City/Event Name]"
    - **Description**: Brief description of your meetup
    - **Start/End dates**: When participants can claim the MEMO
    - **Quantity**: Number of expected attendees
