@@ -53,6 +53,5 @@ For additional resources, templates, and detailed guides:
 
 ---
 
-[[dApp](https://dotmemo.xyz/)](https://dotmemo.xyz) | [[X (Twitter)](https://x.com/polkadotmemo)](https://x.com/polkadotmemo) | [[Support (Telegram)](https://t.me/dotmemoxyz)](https://t.me/dotmemoxyz)
 
 © 2024 Dotmemo
