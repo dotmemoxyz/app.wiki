@@ -29,7 +29,7 @@ Hackers with claimed Road to Sub Zero MEMOs will be eligible for special communi
 
 ### Step 2: Distribute to Attendees
 
-- Share the MEMO secret code with your meetup attendees
+- Share the MEMO secret code with your meetup attendees (via QR or link)
 - Display the code during your event
 - Encourage hackers to claim their MEMO before leaving
 
