@@ -16,9 +16,10 @@ Hackers with claimed Road to Sub Zero MEMOs will be eligible for special communi
 
 ### Step 1: Create Your Event MEMO
 
-1. Visit https://dotmemo.xyz
-2. Click **"Create"**
-3. Fill out the form with your event details:
+1. Make sure to have DOT on the Polkadot Asset Hub
+2. Visit https://dotmemo.xyz
+3. Click **"Create"**
+4. Fill out the form with your event details:
    - **Artwork**: Upload this gif: https://drive.google.com/drive/folders/1jRKASgm_ly1TsSAcK8kzD8HH8xeTF5pc
    - **MEMO name**: "Road to Sub0 - [Your City/Event Name]"
    - **Description**: Brief description of your meetup
