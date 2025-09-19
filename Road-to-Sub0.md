@@ -41,7 +41,7 @@ You can check which addresses have claimed your MEMO to verify participation.
 
 For additional resources, templates, and detailed guides:
 
-- link
+- https://github.com/dotmemoxyz/app/wiki
 
 ## 🔗 Quick Links
 
