@@ -43,10 +43,6 @@ For additional resources, templates, and detailed guides:
 
 - https://github.com/dotmemoxyz/app/wiki
 
-## 🔗 Quick Links
-
-- Dotmemo Wiki - https://github.com/dotmemoxyz/app/wiki
-
 ## 💬 Need Help?
 
 - Join our Telegram Support https://t.me/dotmemoxyz
